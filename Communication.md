@@ -44,9 +44,9 @@ The client will for example send to the server his new position. It is done with
 13
 
 ## LEVEL
-| 14     | 00      | 00        | 00*                  |
-|--------|---------|-----------|----------------------|
-| Header | N°Lines | N°Columns | 1 byte for evry Tile |
+| *HEX*  | 14     | 00      | 00        | 00*                  |
+|--------|--------|---------|-----------|----------------------|
+| *NAME* | Header | N°Lines | N°Columns | 1 byte for evry Tile |
 
 
 ## RECEPTION
