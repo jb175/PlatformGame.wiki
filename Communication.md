@@ -44,7 +44,10 @@ The client will for example send to the server his new position. It is done with
 13
 
 ## LEVEL
-14 00{byte for the number of lines for the level} 00{byte for the number of columns for the level} 00{one byte for every tile on the game}
+| 14     | 00      | 00        | 00*                  |
+|--------|---------|-----------|----------------------|
+| Header | N°Lines | N°Columns | 1 byte for evry Tile |
+
 
 ## RECEPTION
 15
