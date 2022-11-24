@@ -17,3 +17,7 @@ The client will for example send to the server his new position. It is done with
 | VERSION 	| 13            |
 | LEVEL 	| 14            |
 | RECEPTION	| 15            |
+
+# Content
+## NEWJOINER
+00 + message sous la forme d'un string convertis en byte
